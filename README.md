@@ -61,11 +61,12 @@ Irvine32 Library
 Windows Console
 
 # ▶️ How to Run
+
 Requirements
 
 Windows OS
 
-MASM installed
+MASM32 installed
 
 Irvine32 library configured
 
@@ -79,3 +80,10 @@ link /SUBSYSTEM:CONSOLE pacman.obj
 pacman.exe
 
 (Note) If the game don't run on your device than run it on the Visual Studio Code with Extension MASM-Tasm
+
+
+# Two Files Uploaded
+
+code.asm (MASM32 File)
+
+Code.text (Text File)
