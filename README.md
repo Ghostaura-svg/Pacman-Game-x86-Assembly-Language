@@ -1,13 +1,11 @@
-# Pacman-Game-x86-Assembly-Language
+# PAC-MAN Game in x86 Assembly (MASM + Irvine32)
 My 3rd Semester Project of Pac-Man Game in Assembly Language
-🟡# PAC-MAN Game in x86 Assembly (MASM + Irvine32)
 
 A console-based implementation of the classic PAC-MAN game written in x86 Assembly Language using the MASM assembler and Irvine32 library. This project demonstrates low-level programming concepts including memory handling, procedures, keyboard input processing, and real-time game logic.
 
 Developed as part of the Computer Organization and Assembly Language course.
 
-📌 Project Overview
-
+📌**Project Overview**
 This project recreates the PAC-MAN gameplay experience in a text-based console environment. The player navigates through a maze, collects dots, avoids ghosts, and attempts to win before losing all lives.
 
 The project focuses on applying low-level programming skills such as:
@@ -24,7 +22,7 @@ Game loop control
 
 Collision detection logic
 
-🎮 Game Features
+🎮** Game Features**
 
 🧩 Text-based maze rendering
 
