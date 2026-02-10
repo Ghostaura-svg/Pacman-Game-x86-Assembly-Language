@@ -73,7 +73,9 @@ Visual Studio / MASM build environment
 
 # Commands To Run on Command-Line interface
 ml /c /coff pacman.asm
+
 link /SUBSYSTEM:CONSOLE pacman.obj
+
 pacman.exe
 
 (Note) If the game don't run on your device than run it on the Visual Studio Code with Extension MASM-Tasm
